@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\vikin\\source\\repos\\SportsSln\\SportsStore\\SportsStore.csproj": {}
+    "C:\\Users\\supor\\source\\repos\\STUDY.SportsStore\\SportsStore.csproj": {}
   },
   "projects": {
-    "C:\\Users\\vikin\\source\\repos\\SportsSln\\SportsStore\\SportsStore.csproj": {
+    "C:\\Users\\supor\\source\\repos\\STUDY.SportsStore\\SportsStore.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\vikin\\source\\repos\\SportsSln\\SportsStore\\SportsStore.csproj",
+        "projectUniqueName": "C:\\Users\\supor\\source\\repos\\STUDY.SportsStore\\SportsStore.csproj",
         "projectName": "SportsStore",
-        "projectPath": "C:\\Users\\vikin\\source\\repos\\SportsSln\\SportsStore\\SportsStore.csproj",
-        "packagesPath": "C:\\Users\\vikin\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\vikin\\source\\repos\\SportsSln\\SportsStore\\obj\\",
+        "projectPath": "C:\\Users\\supor\\source\\repos\\STUDY.SportsStore\\SportsStore.csproj",
+        "packagesPath": "C:\\Users\\supor\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\supor\\source\\repos\\STUDY.SportsStore\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\vikin\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\supor\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -59,6 +59,10 @@
             "Microsoft.EntityFrameworkCore.SqlServer": {
               "target": "Package",
               "version": "[10.0.0, )"
+            },
+            "bootstrap": {
+              "target": "Package",
+              "version": "[5.3.8, )"
             }
           },
           "imports": [
