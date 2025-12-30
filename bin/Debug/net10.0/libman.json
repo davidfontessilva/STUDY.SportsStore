@@ -9,6 +9,10 @@
         "dist/css/bootstrap.min.css",
         "dist/js/bootstrap.bundle.min.js"
       ]
+    },
+    {
+      "library": "@fortawesome/fontawesome-free@5.15.4",
+      "destination": "wwwroot/lib/fontawesome"
     }
   ]
 }
